@@ -1,0 +1,16 @@
+:root{--bg:#dcefff;--c:#fff;--a:#bfe0f7;--b:#ded4f7;--ink:#3f4a6b}
+body.lavender{--bg:#ece6fc;--a:#d5c8f6;--b:#c9e6fa}body.cloud{--bg:#e6ebf2;--a:#cfd9e8;--b:#e3ddf4}
+*{box-sizing:border-box}body{margin:0 auto;max-width:480px;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.4 ui-rounded,"Arial Rounded MT Bold",system-ui,sans-serif;overflow-x:hidden;padding:env(safe-area-inset-top) 12px 100px}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+button,.file{font:inherit;color:inherit;border:0;border-radius:22px;background:var(--c);min-height:48px;padding:8px 14px;box-shadow:0 4px 0 var(--a)}button:active{transform:translateY(3px);box-shadow:none}button.on{background:var(--b)}button:disabled{opacity:.5}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:480px;margin:auto;display:flex;gap:4px;padding:8px 6px calc(8px + env(safe-area-inset-bottom));background:var(--a)}nav button{flex:1;padding:4px 0;font-size:13px;box-shadow:none}
+h2{margin:8px 0}h3{margin:14px 0 6px}.card{background:var(--c);border-radius:32px;padding:14px;text-align:center}.clock{font-size:56px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}.big button{min-height:76px}
+.pup{width:220px;max-width:100%;display:block;margin:auto;animation:breathe 3s ease-in-out infinite}.happy .pup{animation:hop .5s 3}.sleepy .pup{animation-duration:6s}.playful .pup{animation:wig .6s 4}
+@keyframes breathe{50%{transform:scale(1.03)}}@keyframes hop{50%{transform:translateY(-16px)}}@keyframes wig{25%{transform:rotate(-7deg)}75%{transform:rotate(7deg)}}
+.still *{animation:none!important;transition:none!important}main>*{animation:in .2s}@keyframes in{from{opacity:0}}
+meter{width:100%;height:18px}label{display:flex;align-items:center;gap:8px}label span{width:100px;text-align:left}
+.room{position:relative;height:360px;border-radius:32px;overflow:hidden;background:linear-gradient(var(--b) 65%,#c9b79f 65%)}.room svg.d{position:absolute;width:88px;touch-action:none;cursor:grab}.win{position:absolute;left:35%;top:24px;width:30%;height:110px;border:8px solid #fff;border-radius:50px 50px 10px 10px;background:#a9d8f5;box-shadow:0 0 40px 14px #fff8}
+.field{position:relative;height:320px}.field button{position:absolute;font-size:26px}
+.items svg{width:64px;display:block;margin:auto}.items button{font-size:13px}
+#t{position:fixed;bottom:90px;left:20px;right:20px;margin:auto;max-width:440px;background:var(--ink);color:#fff;border-radius:20px;padding:10px;text-align:center}#t:empty{display:none}
